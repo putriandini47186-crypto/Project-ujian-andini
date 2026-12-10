@@ -1,0 +1,248 @@
+/* PENGATURAN DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffdf9;
+    color: #263746;
+}
+
+/* NAVBAR */
+header {
+    background-color: #0a2638;
+    padding: 18px 7%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav ul li a:hover {
+    color: #f4c36a;
+}
+
+/* BERANDA */
+.hero {
+    min-height: 300px;
+    background: linear-gradient(120deg, #16417b, #4e61a7);
+    display: flex;
+    align-items: center;
+    padding: 50px 7%;
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* PROFIL */
+.profil {
+    padding: 50px 7%;
+}
+
+.profil h2,
+.menu h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #16417b;
+}
+
+.profil-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.profil-foto {
+    height: 250px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.profil-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profil-info {
+    background-color: white;
+    border: 1px solid #cbcee9;
+    border-radius: 12px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+.profil-info h3 {
+    color: #16417b;
+    font-size: 24px;
+}
+
+/* BAGIAN MENU */
+.menu {
+    padding: 40px 7%;
+}
+
+/* SETIAP PRODUK TERSUSUN KE BAWAH */
+.menu-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* CONTAINER FOTO DAN KETERANGAN */
+.menu-card {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 15px;
+    width: 100%;
+}
+
+/* CONTAINER FOTO */
+.foto-produk {
+    width: 100%;
+    height: 175px;
+    background-color: white;
+    border: 1px solid #cbcee9;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.foto-produk img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* CONTAINER KETERANGAN */
+.keterangan-produk {
+    background-color: white;
+    border: 1px solid #cbcee9;
+    border-radius: 12px;
+    padding: 18px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.keterangan-produk h3 {
+    font-size: 18px;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.keterangan-produk p {
+    font-size: 14px;
+    color: #7f8c8d;
+    line-height: 1.5;
+}
+
+.price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #16417b;
+    border-top: 1px solid #eeeeee;
+    padding-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #0a2638;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    line-height: 1.8;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 600px) {
+
+    header {
+        padding: 15px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero-text h1 {
+        font-size: 27px;
+    }
+
+    .profil-container {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-card {
+        grid-template-columns: 115px 1fr;
+        gap: 10px;
+    }
+
+    .foto-produk {
+        height: 150px;
+    }
+
+    .keterangan-produk {
+        padding: 10px;
+    }
+
+    .keterangan-produk h3 {
+        font-size: 14px;
+    }
+
+    .keterangan-produk p {
+        font-size: 12px;
+    }
+
+    .price {
+        font-size: 13px;
+    }
+}
